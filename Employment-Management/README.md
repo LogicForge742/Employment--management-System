@@ -24,3 +24,22 @@ Follow these instructions to set up and run the project locally.
 
 1. Clone the repository:
 
+ ## git clone :git@github.com:LogicForge742/Employment--management-System.git
+ 
+
+2. Navigate into the project directory:
+
+
+3. Install dependencies:
+
+npm install
+
+
+### Running the Application
+
+Start the development server:
+
+
+
+
+
