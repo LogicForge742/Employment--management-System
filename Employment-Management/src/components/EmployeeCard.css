@@ -1,0 +1,37 @@
+/* EmployeeCard.css */
+.user-card {
+  max-width: 300px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+  padding: 20px;
+  margin: 15px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2d3748;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.user-card:hover {
+  box-shadow: 0 16px 30px rgba(0,0,0,0.18);
+}
+
+.user-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+  color: #2b6cb0;
+}
+
+.user-card p {
+  font-size: 1rem;
+  margin: 8px 0;
+  color: #4a5568;
+  word-wrap: break-word;
+}
+
+.user-card p:first-of-type {
+  font-weight: 600;
+  color: #2c5282;
+  margin-bottom: 16px;
+}
+

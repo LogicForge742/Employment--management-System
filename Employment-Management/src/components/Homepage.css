@@ -1,0 +1,86 @@
+/* Full viewport wrapper for centering */
+.wrapper {
+  height: 100vh; /* full viewport height */
+  display: flex;
+  justify-content: center; /* center horizontally */
+  align-items: center;     /* center vertically */
+  background-color: #e5e7eb; /* optional background */
+}
+
+/* Your current homepage styles */
+.homepage {
+  max-width: 800px;
+  padding: 20px;
+  background-color: #f9fafb;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  color: #1a202c;
+  text-align: center;
+}
+
+.homepage h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #2c5282;
+}
+
+.homepage p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #4a5568;
+}
+
+.buttons-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* make buttons wrap on smaller screens */
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+  color: white;
+  box-shadow: 0 3px 6px rgba(66, 153, 225, 0.5);
+  min-width: 140px;
+}
+
+/* On hover, background changes and button moves up */
+button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(66, 153, 225, 0.7);
+}
+
+.button-blue {
+  background-color: #3182ce;
+}
+
+.button-blue:hover {
+  background-color: #2b6cb0;
+}
+
+.button-green {
+  background-color: #2b6cb0;
+}
+
+.button-green:hover {
+  background-color: #2b6cb0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+  .buttons-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  button {
+    width: 100%;
+    min-width: initial;
+  }
+}

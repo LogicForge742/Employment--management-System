@@ -1,0 +1,93 @@
+/* Center the container both vertically and horizontally */
+.edit-employee-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical center */
+  align-items: center; /* horizontal center */
+  height: 100vh; /* full viewport height */
+  background-color: #fafafa; /* soft whitish background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 30px;
+  max-width: 450px;
+  margin: 0 auto; /* center horizontally when width is less */
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  color: #1a202c;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Title style */
+.edit-employee-container h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c5282;
+  margin-bottom: 20px;
+}
+
+/* Input styles */
+.edit-employee-container input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.edit-employee-container input:focus {
+  outline: none;
+  border-color: #3182ce;
+  box-shadow: 0 0 8px rgba(49, 130, 206, 0.4);
+}
+
+/* Button container for save/cancel */
+.edit-employee-btns {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Buttons */
+.edit-employee-container button {
+  width: 48%;
+  padding: 14px;
+  background-color: #3182ce;
+  color: white;
+  font-weight: 700;
+  font-size: 1.125rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(49, 130, 206, 0.6);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.edit-employee-container button:hover {
+  background-color: #2b6cb0;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(43, 108, 176, 0.8);
+}
+
+.edit-employee-container button:active {
+  transform: translateY(1px);
+  box-shadow: 0 4px 8px rgba(43, 108, 176, 0.6);
+}
+
+/* Make cancel button red */
+.edit-employee-container button.cancel {
+  background-color: #e53e3e;
+  box-shadow: 0 6px 12px rgba(229, 62, 62, 0.6);
+}
+
+.edit-employee-container button.cancel:hover {
+  background-color: #c53030;
+  box-shadow: 0 8px 16px rgba(197, 48, 48, 0.8);
+}
+
+.edit-employee-container button.cancel:active {
+  box-shadow: 0 4px 8px rgba(197, 48, 48, 0.6);
+}

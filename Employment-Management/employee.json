@@ -1,0 +1,88 @@
+{
+  "employees": [
+    {
+      "id": "4c79",
+      "username": "Pkoech",
+      "password": "m38rmF$",
+      "name": {
+        "firstname": "Brian",
+        "lastname": "Mutaaiii"
+      },
+      "email": "mutai@gmail.com",
+      "phone": "0734534534",
+      "address": {
+        "street": "P.O BOX 19001 -",
+        "number": 501,
+        "city": "Nairobi town",
+        "zipcode": "00100",
+        "geolocation": {
+          "lat": "-45.4545",
+          "long": "34.354"
+        }
+      }
+    },
+    {
+      "id": "3a02",
+      "username": "mor_2314",
+      "password": "83r5^_",
+      "name": {
+        "firstname": "Milton",
+        "lastname": "Ngeno"
+      },
+      "email": "miltongeno@gmail.com",
+      "phone": "0706055215",
+      "address": {
+        "street": "P.O BOX 19001 -",
+        "number": 501,
+        "city": "Nairobi town",
+        "zipcode": "00100",
+        "geolocation": {
+          "lat": "-33.346",
+          "long": "10.354"
+        }
+      }
+    },
+    {
+      "id": "6fe1",
+      "username": "Kiprotich",
+      "password": "kfejk@*_",
+      "name": {
+        "firstname": "Brian",
+        "lastname": "Ngeno"
+      },
+      "email": "brian@gmail.com",
+      "phone": "0741081429",
+      "address": {
+        "street": "P.O BOX 19001 -",
+        "number": 501,
+        "city": "Nairobi town",
+        "zipcode": "00100",
+        "geolocation": {
+          "lat": "-32.4536",
+          "long": "10.566"
+        }
+      }
+    },
+    {
+      "id": "1b8f",
+      "username": "kipkoech",
+      "password": "kfejk@*_",
+      "name": {
+        "firstname": "Milton",
+        "lastname": "Ngeno"
+      },
+      "email": "mltonngeno@gmail.com",
+      "phone": "0706055215",
+      "address": {
+        "street": "P.O BOX 19001 -",
+        "number": 501,
+        "city": "Nairobi town",
+        "zipcode": "00100",
+        "geolocation": {
+          "lat": "-32.4667",
+          "long": "10.3646"
+        }
+      }
+    }
+  ]
+}
